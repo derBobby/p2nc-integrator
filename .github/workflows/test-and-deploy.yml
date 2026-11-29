@@ -20,7 +20,7 @@ jobs:
       packages: write
       issues: write
       pull-requests: write
-    uses: derBobby/java-pipelines/.github/workflows/callable-mvn-deploy.yml@v4.0.6
+    uses: derBobby/java-pipelines/.github/workflows/callable-mvn-deploy.yml@v4.0.7
 
   codeql:
     needs: mvn-deploy
@@ -28,7 +28,7 @@ jobs:
       contents: read
       actions: read
       security-events: write
-    uses: derBobby/java-pipelines/.github/workflows/callable-codeql.yml@v4.0.6
+    uses: derBobby/java-pipelines/.github/workflows/callable-codeql.yml@v4.0.7
 
   docker:
     needs: mvn-deploy
